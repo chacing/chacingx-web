@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: omeirox-batch-resi
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: BINDERBYTE_API_KEY
+        sync: false
+      - key: CONCURRENCY
+        value: "5"
